@@ -14,6 +14,8 @@ Self-taught. TensorFlow-certified. Shipping in public.
 
 **[OpenMemoryLabs-v1](https://github.com/ManzilS/OpenMemoryLabs-v1)** — Experimental lab for evaluating RAG strategies and long-term agent-memory architectures. Measures retrieval accuracy, context efficiency, and latency across competing designs.
 
+**[Data-analysis](https://github.com/ManzilS/Data-analysis)** — my analytics workbench: data-cleaning drills (missing values, messy entries, date parsing, normalization), SQL (analytic functions, joins, COVID queries), Python, and finished dashboards in Tableau (COVID), Power BI (data-pro survey), and Excel (bike sales). Also home to two full projects: a diabetes healthcare analysis end-to-end (EDA → logistic regression, 77.4% accuracy) and an HR turnover analysis.
+
 ---
 
 #### 🧰 Stack
