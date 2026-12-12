@@ -11,9 +11,9 @@ I build local-first LLM infrastructure in Python: retrieval (RAG), agent memory,
 | Project | What it does | Evidence |
 | --- | --- | --- |
 | [localagent](https://github.com/ManzilS/localagent) | Local-first AI agent for files, documents, web research and desktop tasks, on Ollama plus optional hosted models and MCP servers | 130+ tests, CI on Windows |
-| [OpenMemoryLabs](https://github.com/ManzilS/OpenMemoryLabs-v1) | Lab for measuring RAG and agent-memory techniques: hybrid BM25/vector retrieval, reranking, HyDE, graph memory, token budgets | 450+ tests, [findings](https://github.com/ManzilS/OpenMemoryLabs-v1#results) |
-| [LocalBrain](https://github.com/ManzilS/LocalBrain) | Local document ingestion and retrieval: content-defined chunking, LanceDB + SQLite FTS5 + Kuzu, hybrid search with GraphRAG | 300+ tests |
-| [router](https://github.com/ManzilS/router) | OpenAI-compatible gateway in front of OpenAI, Gemini, Ollama and LM Studio, with plugin adapters, middleware, auth and rate limits | ~100 tests, Docker |
+| [OpenMemoryLabs](https://github.com/ManzilS/OpenMemoryLabs-v1) | Lab for measuring RAG and agent-memory techniques: hybrid BM25/vector retrieval, reranking, HyDE, graph memory, token budgets | 460 tests passing in CI, [findings](https://github.com/ManzilS/OpenMemoryLabs-v1#results) |
+| [LocalBrain](https://github.com/ManzilS/LocalBrain) | Local document ingestion and retrieval: content-defined chunking, LanceDB + SQLite FTS5 + Kuzu, hybrid search with GraphRAG | 300+ tests, CI |
+| [router](https://github.com/ManzilS/router) | OpenAI-compatible gateway in front of OpenAI, Gemini, Ollama and LM Studio, with plugin adapters, middleware, auth, rate limits and a DLP guard | 130+ tests, CI, Docker |
 | [Data-analysis](https://github.com/ManzilS/Data-analysis) | SQL, Python, Tableau, Power BI and Excel work, including a diabetes risk model (logistic regression, 77.4% accuracy) | Notebooks and dashboards |
 
 LocalBrain gets its embeddings through router, and OpenMemoryLabs is where I measure which retrieval and memory designs are worth building.
