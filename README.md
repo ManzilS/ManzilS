@@ -1,26 +1,28 @@
 ### Hi, I'm Nick 👋
 
-I'm an AI Systems Engineer based in Madison, WI, building the infrastructure layer of the LLM stack — RAG pipelines, agent memory, and modular LLM routing.
+I build local-first LLM infrastructure in Python: retrieval (RAG), agent memory, LLM routing, and agents that run on your own machine. Self-taught, TensorFlow Developer Certified, based in Madison, WI.
 
-Self-taught. TensorFlow-certified. Shipping in public.
+**Open to AI/ML Engineer, Backend + AI, and AI infrastructure roles**, remote or in the Madison area.
 
 ---
 
-#### 🛠 What I'm building
+#### 🛠 Projects
 
-**[router](https://github.com/ManzilS/router)** — A modular AI routing engine. One OpenAI-compatible API in front of multiple LLM providers (OpenAI, Gemini, Ollama, LMStudio). Declarative `plugins.yaml` config, adapter + middleware architecture.
+| Project | What it does | Evidence |
+| --- | --- | --- |
+| [localagent](https://github.com/ManzilS/localagent) | Local-first AI agent for files, documents, web research and desktop tasks, on Ollama plus optional hosted models and MCP servers | 130+ tests, CI on Windows |
+| [OpenMemoryLabs](https://github.com/ManzilS/OpenMemoryLabs-v1) | Lab for measuring RAG and agent-memory techniques: hybrid BM25/vector retrieval, reranking, HyDE, graph memory, token budgets | 450+ tests, [findings](https://github.com/ManzilS/OpenMemoryLabs-v1#results) |
+| [LocalBrain](https://github.com/ManzilS/LocalBrain) | Local document ingestion and retrieval: content-defined chunking, LanceDB + SQLite FTS5 + Kuzu, hybrid search with GraphRAG | 300+ tests |
+| [router](https://github.com/ManzilS/router) | OpenAI-compatible gateway in front of OpenAI, Gemini, Ollama and LM Studio, with plugin adapters, middleware, auth and rate limits | ~100 tests, Docker |
+| [Data-analysis](https://github.com/ManzilS/Data-analysis) | SQL, Python, Tableau, Power BI and Excel work, including a diabetes risk model (logistic regression, 77.4% accuracy) | Notebooks and dashboards |
 
-**[LocalBrain](https://github.com/ManzilS/LocalBrain)** — High-performance local file ingestion engine. Semantic chunking, hybrid SQLite + LanceDB storage, and a handoff to `router` for LLM access. Built for privacy-sensitive workloads where everything runs locally.
-
-**[OpenMemoryLabs-v1](https://github.com/ManzilS/OpenMemoryLabs-v1)** — Experimental lab for evaluating RAG strategies and long-term agent-memory architectures. Measures retrieval accuracy, context efficiency, and latency across competing designs.
-
-**[Data-analysis](https://github.com/ManzilS/Data-analysis)** — my analytics workbench: data-cleaning drills (missing values, messy entries, date parsing, normalization), SQL (analytic functions, joins, COVID queries), Python, and finished dashboards in Tableau (COVID), Power BI (data-pro survey), and Excel (bike sales). Also home to two full projects: a diabetes healthcare analysis end-to-end (EDA → logistic regression, 77.4% accuracy) and an HR turnover analysis.
+LocalBrain gets its embeddings through router, and OpenMemoryLabs is where I measure which retrieval and memory designs are worth building.
 
 ---
 
 #### 🧰 Stack
 
-`Python` · `PyTorch` · `TensorFlow` · `LanceDB` · `SQLite` · `OpenAI API` · `Gemini` · `Ollama` · `LMStudio` · `Embeddings` · `Linux` · `Git`
+`Python` · `PyTorch` · `TensorFlow` · `FastAPI` · `LanceDB` · `SQLite FTS5` · `Kuzu` · `Ollama` · `OpenAI API` · `Gemini` · `LM Studio` · `Docker` · `pytest` · `GitHub Actions`
 
 ---
 
@@ -28,12 +30,8 @@ Self-taught. TensorFlow-certified. Shipping in public.
 
 - TensorFlow Developer Certificate (Google, 2023)
 - Google Advanced Data Analytics Certificate (Coursera, 2023)
-- Associate Degree — Liberal Arts Transfer (Science / Math / Technology), Madison College (expected 2027)
+- Associate Degree, Liberal Arts Transfer (Science / Math / Technology), Madison College (expected 2027)
 
 ---
-
-#### 💼 Currently
-
-**Open to AI/ML Engineer, Backend + AI, or AI infrastructure roles** — remote or on-site/hybrid in the Madison, WI area.
 
 📬 [manzilsapkota@gmail.com](mailto:manzilsapkota@gmail.com) · [LinkedIn](https://www.linkedin.com/in/manzilsapkota/)
